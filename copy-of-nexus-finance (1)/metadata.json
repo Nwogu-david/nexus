@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Nexus Finance",
+  "description": "A comprehensive, responsive neo-banking application featuring transaction tracking, bill payments, real-time market insights, and AI-powered financial coaching.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
